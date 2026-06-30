@@ -1,0 +1,63 @@
+{"title":"Help Desk Manager","company":"TechSupport","location":"Paris","contract":"CDI","salary":"36k - 46k EUR","_id":"35zmVR31iGCFitAb"}
+{"title":"Business Development Manager","company":"GrowthEngine","location":"Remote","contract":"CDI","salary":"45k - 60k EUR","_id":"5VikwYn200DKGQfZ"}
+{"title":"Python Developer","company":"DataViz","location":"Toulouse","contract":"CDI","salary":"40k - 50k EUR","_id":"5n90RPS1V7wesBf8"}
+{"title":"Receptionist","company":"HRConsult","location":"Paris","contract":"CDI","salary":"22k - 28k EUR","_id":"5pMgclM9K7NHfhr1"}
+{"title":"HR Business Partner","company":"PeopleCo","location":"Paris","contract":"CDI","salary":"42k - 54k EUR","_id":"79dIVEbeayyYOcNh"}
+{"title":"SEO Consultant","company":"SEOExpert","location":"Remote","contract":"Freelance","salary":"450 EUR / jour","_id":"7tWrY3peLKw2U00o"}
+{"title":"Management Consultant","company":"McKinsey-like","location":"Remote","contract":"CDI","salary":"50k - 70k EUR","_id":"8MWCTO1DscQurQmn"}
+{"title":"Responsable Logistique","company":"LogisticPro","location":"Lyon","contract":"CDI","salary":"38k - 48k EUR","_id":"8biQvhlUYj4NA6j9"}
+{"title":"Community Manager","company":"SocialBuzz","location":"Remote","contract":"CDI","salary":"28k - 36k EUR","_id":"9RLS8mVjX9QN9U9N"}
+{"title":"SCRUM Master","company":"AgilePro","location":"Remote","contract":"CDI","salary":"42k - 54k EUR","_id":"9lYFuzMdZkuT1plT"}
+{"title":"Chauffeur Livreur","company":"DeliveryPlus","location":"Marseille","contract":"CDD","salary":"1800 - 2200 EUR/mois","_id":"A4o0UCvKNxLkb0nh"}
+{"title":"Graphic Designer","company":"BrandDesign","location":"Remote","contract":"CDI","salary":"30k - 40k EUR","_id":"BPEXPhr3LzFtMEob"}
+{"title":"Data Engineer","company":"BigData Inc","location":"Lyon","contract":"CDI","salary":"46k - 56k EUR","_id":"BUq5L5lQ8bz6zKei"}
+{"title":"SEO Specialist","company":"SearchPro","location":"Toulouse","contract":"CDI","salary":"30k - 40k EUR","_id":"CQSwseNj97hKd96b"}
+{"title":"Full Stack Developer","company":"CloudBase","location":"Remote","contract":"CDI","salary":"45k - 55k EUR","_id":"CXUhLVJ9tuk6zPLo"}
+{"title":"Commercial B2B","company":"SalesPro","location":"Paris","contract":"CDI","salary":"30k - 45k EUR","_id":"Cr28GftKVKW0P1i4"}
+{"title":"Senior React Developer","company":"PixelWorks","location":"Paris","contract":"CDI","salary":"50k - 65k EUR","_id":"Djn18fht0ykWDUdR"}
+{"title":"Account Executive","company":"EnterpriseSales","location":"Paris","contract":"CDI","salary":"40k - 55k EUR","_id":"FqSW2DoHRylHtPTi"}
+{"title":"Senior Accountant","company":"FinanceCore","location":"Paris","contract":"CDI","salary":"40k - 52k EUR","_id":"FqaImtf8vmobuQcl"}
+{"title":"Comptable","company":"Accounting360","location":"Bordeaux","contract":"CDI","salary":"32k - 42k EUR","_id":"GGnlh0BS6bz2TNul"}
+{"title":"BI Analyst","company":"BusinessIQ","location":"Paris","contract":"CDI","salary":"40k - 50k EUR","_id":"IJMQ6AB5O7zNTBny"}
+{"title":"Responsable Marketing","company":"BlueMarket","location":"Marseille","contract":"Freelance","salary":"450 EUR / jour","_id":"JTZZ4a1WUB5JTGUM"}
+{"title":"Senior Data Scientist","company":"AILab","location":"Paris","contract":"CDI","salary":"55k - 70k EUR","_id":"KC5SjZHipfOGfLPk"}
+{"title":"Account Manager","company":"SalesForce","location":"Paris","contract":"CDI","salary":"35k - 48k EUR","_id":"MOLEbYjY0yhHikK7"}
+{"title":"Administrative Assistant","company":"AdminPro","location":"Bordeaux","contract":"CDI","salary":"24k - 30k EUR","_id":"MQ3JTW3vp3t4cB9X"}
+{"title":"Mobile Developer Android","company":"AppCore","location":"Remote","contract":"CDI","salary":"41k - 51k EUR","_id":"NYdrJcYUHFXJDHHU"}
+{"title":"Mobile Developer iOS","company":"AppCore","location":"Paris","contract":"CDI","salary":"42k - 52k EUR","_id":"OTElh92pwBfPDHXE"}
+{"title":"Consultant Freelance IT","company":"TechFreelance","location":"Remote","contract":"Freelance","salary":"500 EUR / jour","_id":"P41ptve0J4dwJJw4"}
+{"title":"Product Manager","company":"ProductLeads","location":"Paris","contract":"CDI","salary":"50k - 65k EUR","_id":"PpaIsRzdPopf3d8a"}
+{"title":"Chargé de Recrutement","company":"TalentHunt","location":"Remote","contract":"CDI","salary":"30k - 40k EUR","_id":"Q3fEYRy5oxCOWAox"}
+{"title":"Développeur Backend Node.js","company":"TechCore","location":"Lyon","contract":"CDI","salary":"42k - 52k EUR","_id":"S1zRJINH0BaKy4fa"}
+{"title":"Content Manager","company":"ContentCraft","location":"Remote","contract":"CDI","salary":"29k - 38k EUR","_id":"SsgboVAndz7r7kWk"}
+{"title":"Data Analyst Junior","company":"InsightPro","location":"Remote","contract":"CDI","salary":"34k - 42k EUR","_id":"TsdPDzgddionrT7K"}
+{"title":"Consultant UX/UI","company":"DesignConsult","location":"Remote","contract":"Freelance","salary":"600 EUR / jour","_id":"V6WRJFAxnMIGUIZb"}
+{"title":"Business Consultant","company":"ConsultPro","location":"Paris","contract":"CDI","salary":"45k - 60k EUR","_id":"WBT5zopN8tQygyIL"}
+{"title":"Copywriter","company":"ContentAgency","location":"Remote","contract":"Freelance","salary":"400 EUR / jour","_id":"Wd7bBbr7pNB4xINa"}
+{"title":"Strategy Director","company":"StrategyCo","location":"Paris","contract":"CDI","salary":"60k - 80k EUR","_id":"XQF8R147oc8LXzAL"}
+{"title":"Machine Learning Engineer","company":"DeepAI","location":"Remote","contract":"CDI","salary":"50k - 65k EUR","_id":"XcE3kRR4WZbemEFH"}
+{"title":"Gestionnaire Paie","company":"PayrollPro","location":"Nantes","contract":"CDI","salary":"28k - 36k EUR","_id":"ZzIST1aUUR3wxfvn"}
+{"title":"Marketing Manager","company":"GrowthCo","location":"Paris","contract":"CDI","salary":"40k - 52k EUR","_id":"aOw1Rd1tokr7DKXQ"}
+{"title":"Développeur Frontend React","company":"Nova Digital","location":"Paris","contract":"CDI","salary":"38k - 48k EUR","_id":"bFp56tHI39FQkTvh"}
+{"title":"Quality Assurance Manager","company":"QualityFirst","location":"Remote","contract":"CDI","salary":"40k - 50k EUR","_id":"cPVevY5o9O5ucPF3"}
+{"title":"Software Architect","company":"TechConsult","location":"Paris","contract":"CDI","salary":"60k - 75k EUR","_id":"cjUgGbSXahccpKQL"}
+{"title":"Responsable Marketing","company":"BlueMarket","location":"Marseille","contract":"CDI","salary":"38k - 48k EUR","_id":"eqrVsXCWTn9JiTGL"}
+{"title":"UI/UX Designer","company":"CreativeStudio","location":"Paris","contract":"CDI","salary":"35k - 45k EUR","_id":"iQjmsbfZjudt1XLZ"}
+{"title":"Responsable RH","company":"HRManagement","location":"Paris","contract":"CDI","salary":"40k - 52k EUR","_id":"ic7eVwIZapijxASB"}
+{"title":"Financial Analyst","company":"FinanceDesk","location":"Remote","contract":"CDI","salary":"38k - 48k EUR","_id":"j1dXzZGAGJoOigaJ"}
+{"title":"Sales Director","company":"SalesLeadership","location":"Paris","contract":"CDI","salary":"55k - 75k EUR","_id":"jj6q5PQi2UrefTf5"}
+{"title":"Web Designer","company":"DigitalArt","location":"Lyon","contract":"CDI","salary":"32k - 42k EUR","_id":"jx0hldQgK3zmo9lL"}
+{"title":"Trésorier","company":"TreasuryPro","location":"Paris","contract":"CDI","salary":"42k - 54k EUR","_id":"kpn18pXrPiycoSQ2"}
+{"title":"DevOps Engineer","company":"CloudOps","location":"Remote","contract":"CDI","salary":"48k - 60k EUR","_id":"mHpJtGrfs5nek071"}
+{"title":"Controller Financier","company":"FinanceCtrl","location":"Paris","contract":"CDI","salary":"45k - 58k EUR","_id":"nCSU6tYapoCNvDAf"}
+{"title":"System Administrator","company":"InfraTech","location":"Paris","contract":"CDI","salary":"38k - 48k EUR","_id":"nyy2E7fs4VasXCeO"}
+{"title":"Web Developer PHP","company":"WebPro","location":"Bordeaux","contract":"CDI","salary":"35k - 45k EUR","_id":"o3Y5eXLJCdAOzueL"}
+{"title":"Chef de Projet Logistique","company":"SupplyChain","location":"Nantes","contract":"CDI","salary":"40k - 52k EUR","_id":"qDeIcEoZwI3haaAO"}
+{"title":"Senior UX Designer","company":"UserCentric","location":"Paris","contract":"CDI","salary":"45k - 58k EUR","_id":"qaqLpgX4oYMsxbmz"}
+{"title":"Brand Manager","company":"LuxeBrand","location":"Paris","contract":"CDI","salary":"42k - 54k EUR","_id":"qmPWsaEhwin0z3D8"}
+{"title":"Chef de Projet","company":"ProjectLeads","location":"Paris","contract":"CDI","salary":"42k - 54k EUR","_id":"r0kuL1dxV5dNO8Lg"}
+{"title":"Analytics Specialist","company":"DataStudio","location":"Nantes","contract":"CDI","salary":"36k - 45k EUR","_id":"sIu45yT47ZTabWSL"}
+{"title":"Technicien Support IT","company":"HelpNet","location":"Lyon","contract":"CDD","salary":"26k - 32k EUR","_id":"uK12L1jViIedlGCl"}
+{"title":"Digital Marketing Specialist","company":"OnlineGrowth","location":"Remote","contract":"CDI","salary":"32k - 42k EUR","_id":"wM9y1mZySN0PvJVz"}
+{"title":"IT Support Specialist","company":"ITHelp","location":"Nantes","contract":"CDI","salary":"28k - 35k EUR","_id":"zXqonPErMgdD16yW"}
+{"title":"Chef de Projet Web","company":"WebProject","location":"Remote","contract":"Freelance","salary":"550 EUR / jour","_id":"zycqtmiV9bpHOm4m"}
